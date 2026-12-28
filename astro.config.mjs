@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({ site: 'https://twojarodzinnaimpreza.pl' });
+export default defineConfig({ site: 'https://salanadjasieniem.pl' });

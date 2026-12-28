@@ -36,31 +36,59 @@ const gallery = [
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Sala na imprezy Łódź | Nad Jasieniem</title>
+  <title>Sala na chrzciny, roczki i jubileusze – Łódź | Nad Jasieniem</title>
 
   <meta
     name="description"
-    content="Kameralna sala na imprezy w Łodzi do 33 osób. Urodziny, chrzciny, komunie, spotkania rodzinne i firmowe. Wynajem sali Nad Jasieniem."
+    content="Kameralna sala na przyjęcia rodzinne w Łodzi, na wyłączność do 33 osób: chrzciny, roczki, jubileusze. Niedziela 1400 zł, sobota 1600 zł. Tel. 795 309 108."
   />
   <link rel="canonical" href="https://salanadjasieniem.pl/" />
   <link rel="icon" type="image/png" href="/favicon.png" />
 
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:site_name" content="Sala Nad Jasieniem" />
+  <meta property="og:title" content="Sala na chrzciny, roczki i jubileusze w Łodzi" />
+  <meta property="og:description" content="Kameralna sala na wyłączność, do 33 osób. Rodzinne przyjęcia w soboty i niedziele. Niedziela 1400 zł, sobota 1600 zł." />
+  <meta property="og:url" content="https://salanadjasieniem.pl/" />
+  <meta property="og:image" content="https://salanadjasieniem.pl/images/sala_dekoracja.jpg" />
+  <meta property="og:image:alt" content="Sala Nad Jasieniem przygotowana na przyjęcie" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "EventVenue",
-  "@id": "https://salanadjasieniem.pl/#venue",
-  "name": "Sala Nad Jasieniem",
-  "url": "https://salanadjasieniem.pl/",
-  "telephone": "+48795309108",
-  "description": "Kameralna sala na imprezy w Łodzi. Samodzielny wynajem sali dla maksymalnie 33 osób oraz możliwość organizacji przyjęcia z obsługą i cateringiem dla maksymalnie 45 osób.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Al. Politechniki 31",
-    "postalCode": "93-557",
-    "addressLocality": "Łódź",
-    "addressCountry": "PL"
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://salanadjasieniem.pl/#website",
+      "url": "https://salanadjasieniem.pl/",
+      "name": "Sala Nad Jasieniem",
+      "alternateName": "Sala „Nad Jasieniem” Łódź",
+      "inLanguage": "pl-PL"
+    },
+    {
+      "@type": ["EventVenue", "LocalBusiness"],
+      "@id": "https://salanadjasieniem.pl/#venue",
+      "name": "Sala Nad Jasieniem",
+      "url": "https://salanadjasieniem.pl/",
+      "telephone": "+48795309108",
+      "image": [
+        "https://salanadjasieniem.pl/images/sala_dekoracja.jpg",
+        "https://salanadjasieniem.pl/images/sala-stoly.jpg",
+        "https://salanadjasieniem.pl/images/sala-wnetrze.jpg"
+      ],
+      "priceRange": "1400–1600 zł",
+      "description": "Kameralna sala na przyjęcia rodzinne w Łodzi: chrzciny, roczki, jubileusze i rodzinne uroczystości w soboty i niedziele. Samodzielny wynajem sali na wyłączność dla maksymalnie 33 osób oraz możliwość organizacji przyjęcia z obsługą i cateringiem dla maksymalnie 45 osób.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Al. Politechniki 31",
+        "postalCode": "93-557",
+        "addressLocality": "Łódź",
+        "addressCountry": "PL"
+      }
+    }
+  ]
 }
 </script>
 
@@ -1007,22 +1035,22 @@ const gallery = [
         <div class="eyebrow">
           <span class="spark">✦</span>
 
-          SALA NA IMPREZY W ŁODZI
+          PRZYJĘCIA RODZINNE W ŁODZI
         </div>
 
         <h1>
-          Przestrzeń na
-          Twoją imprezę.
+          Chrzciny, roczki,
+          jubileusze.
         </h1>
 
         <p class="hero-description">
-          Kameralna sala do 33 osób
-          na urodziny, chrzciny,
-          komunie i spotkania rodzinne.
+          Kameralna sala na wyłączność, do 33 osób.
+          Przyjęcie po chrzcie, roczek, jubileusz
+          czy rodzinny obiad – w soboty i niedziele.
         </p>
 
         <div class="hero-price">
-          Wynajem od 1400 zł
+          Niedziela 1400 zł · Sobota 1600 zł
         </div>
 
         <div class="hero-buttons">
@@ -1062,14 +1090,14 @@ const gallery = [
       </div>
 
       <h2>
-        Impreza bez stresu
+        Przyjęcie bez stresu
         i sprzątania.
       </h2>
 
       <p class="lead">
         Wynajmij kameralną salę
         w Łodzi i zorganizuj
-        przyjęcie po swojemu.
+        rodzinne przyjęcie po swojemu.
       </p>
 
       <div class="benefits">
@@ -1085,9 +1113,9 @@ const gallery = [
 
           <p>
             Kameralna przestrzeń
-            na rodzinne
-            i okolicznościowe
-            spotkania.
+            na chrzciny, roczki
+            i rodzinne
+            uroczystości.
           </p>
         </article>
 
@@ -1119,7 +1147,7 @@ const gallery = [
           </h3>
 
           <p>
-            Po imprezie
+            Po przyjęciu
             nie musisz martwić się
             sprzątaniem sali.
           </p>
@@ -1176,9 +1204,9 @@ const gallery = [
         </h2>
 
         <p class="lead">
-          Urodziny, chrzciny,
-          komunia, spotkanie rodzinne
-          czy impreza firmowa.
+          Chrzciny, roczek, jubileusz,
+          rocznica ślubu
+          czy rodzinny obiad.
         </p>
 
         <ul class="checklist">
@@ -1272,7 +1300,7 @@ const gallery = [
         <article class="price-card">
 
           <h3 style="color:white">
-            Piątek / Niedziela
+            Niedziela
           </h3>
 
           <div class="price">
@@ -1280,8 +1308,9 @@ const gallery = [
           </div>
 
           <p>
-            Wynajem sali
-            do 33 osób.
+            Wynajem sali do 33 osób.
+            Idealny termin na przyjęcie po chrzcie,
+            roczek lub rodzinny obiad.
           </p>
 
         </article>
@@ -1298,8 +1327,9 @@ const gallery = [
           </div>
 
           <p>
-            Wynajem sali
-            do 33 osób.
+            Wynajem sali do 33 osób.
+            Na jubileusz, rocznicę ślubu
+            lub wieczorne przyjęcie do 24:00.
           </p>
 
         </article>
@@ -1310,7 +1340,7 @@ const gallery = [
       <div class="included">
 
         <div>
-          ✓ 8 godzin imprezy
+          ✓ 8 godzin przyjęcia
         </div>
 
         <div>
@@ -1393,12 +1423,18 @@ const gallery = [
           </p>
 
           <strong>
-            od 150 zł / os.
+            Wycena indywidualna
           </strong>
 
         </article>
 
       </div>
+
+      <p class="lead" style="margin-top:35px">
+        <a href="/oferta/" style="color:var(--green); font-weight:800">
+          Zobacz pełną ofertę, cennik i najczęstsze pytania →
+        </a>
+      </p>
 
     </div>
 
@@ -1412,18 +1448,19 @@ const gallery = [
     <div class="wrap">
 
       <div class="eyebrow">
-        PO ZMROKU
+        WIECZOREM
       </div>
 
       <h2>
-        A kiedy zaczyna się
-        impreza...
+        A kiedy zapada
+        wieczór…
       </h2>
 
       <p class="lead"
          style="color:white">
-        Przestrzeń zmienia
-        swój charakter.
+        Sala nabiera klimatu – na jubileusz,
+        rocznicę ślubu czy rodzinną kolację.
+        Przyjęcia wieczorne trwają do 24:00.
       </p>
 
     </div>
@@ -1494,9 +1531,9 @@ const gallery = [
 
         <p class="lead"
            style="color:rgba(255,255,255,.78)">
-          Najbliższe terminy szybko
-          się kończą. Zadzwoń
-          i zapytaj o dostępność.
+          Planujesz chrzciny, roczek
+          albo jubileusz? Zadzwoń i zapytaj
+          o wolną niedzielę lub sobotę.
         </p>
 
         <a
@@ -1537,7 +1574,7 @@ const gallery = [
     </div>
 
     <div class="footer-meta">
-      © 2025 · Łódź
+      © {new Date().getFullYear()} · Łódź
       <span class="footer-dot">·</span>
       Designed & built by
       <span class="designer"> GeorgEudezet</span>

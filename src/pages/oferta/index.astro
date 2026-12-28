@@ -1,6 +1,54 @@
 ---
 const phoneDisplay = '795 309 108';
 const phoneLink = '+48795309108';
+
+const faq = [
+  {
+    question: 'Ile kosztuje wynajem sali w weekend?',
+    answer: 'Wynajem sali w niedzielę kosztuje 1400 zł, a w sobotę 1600 zł. W cenie jest 8 godzin przyjęcia, 2 godziny na przygotowanie, stoły i zastawa, sprzątanie oraz dostęp do ogródka.'
+  },
+  {
+    question: 'Ile osób mieści sala?',
+    answer: 'Przy samodzielnym wynajmie sala przeznaczona jest dla maksymalnie 33 osób. Przyjęcia organizowane przez nas z obsługą i cateringiem mogą być przygotowane dla maksymalnie 45 osób.'
+  },
+  {
+    question: 'Na ile godzin wynajmowana jest sala?',
+    answer: 'Wynajem obejmuje 8 godzin przyjęcia oraz dodatkowe 2 godziny na przygotowanie i dekorację sali.'
+  },
+  {
+    question: 'Do której może trwać przyjęcie?',
+    answer: 'Przyjęcia wieczorne kończą się najpóźniej o 24:00.'
+  },
+  {
+    question: 'Czy można mieć własny catering?',
+    answer: 'Tak. Przy samodzielnym wynajmie możesz skorzystać z własnego cateringu.'
+  },
+  {
+    question: 'Czy sprzątanie jest w cenie?',
+    answer: 'Tak. Sprzątanie po przyjęciu jest zawarte w cenie wynajmu.'
+  },
+  {
+    question: 'Czy jest parking i ogródek?',
+    answer: 'Tak. Goście mają dostęp do parkingu oraz ogródka.'
+  },
+  {
+    question: 'Na jakie okazje sprawdza się sala?',
+    answer: 'Na rodzinne uroczystości: przyjęcia po chrzcie, roczki, jubileusze i rocznice ślubu, komunie oraz rodzinne obiady.'
+  }
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer
+    }
+  }))
+};
 ---
 
 <!doctype html>
@@ -9,11 +57,11 @@ const phoneLink = '+48795309108';
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Wynajem sali na imprezy Łódź | Sala Nad Jasieniem</title>
+  <title>Wynajem sali na przyjęcia rodzinne – Łódź | Nad Jasieniem</title>
 
   <meta
     name="description"
-    content="Wynajem kameralnej sali na imprezy w Łodzi. Do 33 osób przy samodzielnym wynajmie lub do 45 osób z obsługą i cateringiem. Urodziny, chrzciny, komunie i spotkania rodzinne."
+    content="Wynajem sali na przyjęcia rodzinne w Łodzi: niedziela 1400 zł, sobota 1600 zł. Sala na wyłączność do 33 osób, 8 h przyjęcia + 2 h na przygotowanie."
   />
 
   <link
@@ -22,6 +70,18 @@ const phoneLink = '+48795309108';
   />
 
   <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:site_name" content="Sala Nad Jasieniem" />
+  <meta property="og:title" content="Wynajem sali na przyjęcia rodzinne w Łodzi" />
+  <meta property="og:description" content="Niedziela 1400 zł, sobota 1600 zł. Sala na wyłączność do 33 osób, 8 godzin przyjęcia i 2 godziny na przygotowanie." />
+  <meta property="og:url" content="https://salanadjasieniem.pl/oferta/" />
+  <meta property="og:image" content="https://salanadjasieniem.pl/images/sala-stoly.jpg" />
+  <meta property="og:image:alt" content="Ustawienie stołów w sali Nad Jasieniem" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
 
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;500;600;700;800&display=swap');
@@ -567,11 +627,12 @@ const phoneLink = '+48795309108';
         </div>
 
         <h1>
-          Wynajem sali na imprezy w Łodzi.
+          Sala na rodzinne przyjęcia w&nbsp;Łodzi.
         </h1>
 
         <p class="hero-description">
-          Kameralna przestrzeń przy al. Politechniki 31.
+          Kameralna przestrzeń przy al. Politechniki 31
+          na chrzciny, roczki, jubileusze i rodzinne uroczystości.
           Wynajmij salę na wyłączność dla maksymalnie 33 osób
           albo powierz nam organizację przyjęcia z obsługą
           i cateringiem dla maksymalnie 45 osób.
@@ -616,7 +677,7 @@ const phoneLink = '+48795309108';
             <li>8 godzin wynajmu</li>
             <li>2 dodatkowe godziny na przygotowanie i dekoracje</li>
             <li>przygotowanie stołów i zastawy</li>
-            <li>sprzątanie po imprezie</li>
+            <li>sprzątanie po przyjęciu</li>
             <li>dostęp do ogródka</li>
             <li>parking</li>
           </ul>
@@ -641,7 +702,7 @@ const phoneLink = '+48795309108';
             <li>bez dodatkowej opłaty za wynajem sali</li>
           </ul>
 
-          <div class="price">od 150 zł / os.</div>
+          <div class="price">Wycena indywidualna</div>
         </article>
 
       </div>
@@ -652,16 +713,16 @@ const phoneLink = '+48795309108';
   <section>
     <div class="wrap">
 
-      <div class="eyebrow">NA RÓŻNE OKAZJE</div>
+      <div class="eyebrow">NA RODZINNE OKAZJE</div>
 
       <h2>Miejsce na wspólne chwile.</h2>
 
       <div class="occasions">
-        <div class="occasion">Urodziny</div>
         <div class="occasion">Chrzciny</div>
+        <div class="occasion">Roczki</div>
+        <div class="occasion">Jubileusze</div>
         <div class="occasion">Komunie</div>
         <div class="occasion">Spotkania rodzinne</div>
-        <div class="occasion">Imprezy firmowe</div>
       </div>
 
     </div>
@@ -678,13 +739,13 @@ const phoneLink = '+48795309108';
       <div class="price-grid">
 
         <article class="price-box">
-          <h3>Piątek / Niedziela</h3>
+          <h3>Niedziela</h3>
 
           <div class="price">
             1400 zł
           </div>
 
-          <p>Wynajem sali do 33 osób.</p>
+          <p>Wynajem sali do 33 osób. Idealny termin na przyjęcie po chrzcie, roczek lub rodzinny obiad.</p>
         </article>
 
 
@@ -695,14 +756,14 @@ const phoneLink = '+48795309108';
             1600 zł
           </div>
 
-          <p>Wynajem sali do 33 osób.</p>
+          <p>Wynajem sali do 33 osób. Na jubileusz, rocznicę ślubu lub wieczorne przyjęcie do 24:00.</p>
         </article>
 
       </div>
 
 
       <div class="included">
-        <div>✓ 8 godzin imprezy</div>
+        <div>✓ 8 godzin przyjęcia</div>
         <div>✓ 2h na przygotowanie</div>
         <div>✓ stoły i zastawa</div>
         <div>✓ sprzątanie</div>
@@ -724,55 +785,13 @@ const phoneLink = '+48795309108';
       <h2>Wszystko, co warto wiedzieć.</h2>
 
 
-      <div class="faq-item">
-        <h3>Ile osób mieści sala?</h3>
+      {faq.map((item) => (
+        <div class="faq-item">
+          <h3>{item.question}</h3>
 
-        <p>
-          Przy samodzielnym wynajmie sala przeznaczona jest
-          dla maksymalnie 33 osób. Przyjęcia organizowane
-          przez nas z obsługą i cateringiem mogą być
-          przygotowane dla maksymalnie 45 osób.
-        </p>
-      </div>
-
-
-      <div class="faq-item">
-        <h3>Na ile godzin wynajmowana jest sala?</h3>
-
-        <p>
-          Wynajem obejmuje 8 godzin imprezy oraz dodatkowe
-          2 godziny na przygotowanie i dekorację sali.
-        </p>
-      </div>
-
-
-      <div class="faq-item">
-        <h3>Czy można mieć własny catering?</h3>
-
-        <p>
-          Tak. Przy samodzielnym wynajmie możesz
-          skorzystać z własnego cateringu.
-        </p>
-      </div>
-
-
-      <div class="faq-item">
-        <h3>Czy sprzątanie jest w cenie?</h3>
-
-        <p>
-          Tak. Sprzątanie po imprezie jest zawarte
-          w cenie wynajmu.
-        </p>
-      </div>
-
-
-      <div class="faq-item">
-        <h3>Czy jest parking i ogródek?</h3>
-
-        <p>
-          Tak. Goście mają dostęp do parkingu oraz ogródka.
-        </p>
-      </div>
+          <p>{item.answer}</p>
+        </div>
+      ))}
 
     </div>
   </section>
@@ -787,7 +806,8 @@ const phoneLink = '+48795309108';
 
       <p>
         Podaj datę wydarzenia, rodzaj przyjęcia
-        i orientacyjną liczbę gości.
+        i orientacyjną liczbę gości. Masz elastyczną datę?
+        Zapytaj o wolne niedziele.
       </p>
 
       <a
