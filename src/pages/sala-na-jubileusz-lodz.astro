@@ -1,0 +1,305 @@
+---
+import PrzyjecieLayout from '../layouts/PrzyjecieLayout.astro';
+
+const phoneDisplay = '795 309 108';
+const phoneLink = '+48795309108';
+
+const faq = [
+  {
+    question: 'Do której może trwać przyjęcie jubileuszowe?',
+    answer: 'Przyjęcia wieczorne kończą się najpóźniej o 24:00. Wynajem obejmuje 8 godzin przyjęcia i 2 dodatkowe godziny na przygotowanie sali.'
+  },
+  {
+    question: 'Ile kosztuje sala na jubileusz?',
+    answer: 'Wynajem sali w niedzielę kosztuje 1400 zł, a w sobotę 1600 zł. W cenie jest 8 godzin przyjęcia, 2 godziny na przygotowanie, stoły i zastawa, sprzątanie oraz dostęp do ogródka.'
+  },
+  {
+    question: 'Ilu gości zmieści sala?',
+    answer: 'Przy samodzielnym wynajmie sala przeznaczona jest dla maksymalnie 33 osób. Przyjęcie z naszą obsługą i cateringiem możemy przygotować dla maksymalnie 45 osób.'
+  },
+  {
+    question: 'Czy możemy mieć własny catering?',
+    answer: 'Tak. Przy samodzielnym wynajmie możesz skorzystać z własnego cateringu. Możesz też wybrać przyjęcie z naszą obsługą i cateringiem.'
+  },
+  {
+    question: 'Czy jest parking?',
+    answer: 'Tak. Goście mają dostęp do parkingu oraz ogródka.'
+  }
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer
+    }
+  }))
+};
+---
+
+<PrzyjecieLayout
+  title="Sala na jubileusz i rocznicę ślubu w Łodzi | Nad Jasieniem"
+  description="Sala na jubileusz, okrągłe urodziny i rocznicę ślubu w Łodzi – na wyłączność, do 33 osób. Sobota 1600 zł, niedziela 1400 zł. Przyjęcia wieczorne do 24:00."
+  path="/sala-na-jubileusz-lodz/"
+  image="/images/sala_swiatla.jpg"
+  imageAlt="Sala Nad Jasieniem z kolorowym oświetleniem"
+  schema={faqSchema}
+>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          ✦ JUBILEUSZE · SALA NAD JASIENIEM
+        </div>
+
+        <h1>
+          Sala na jubileusz w&nbsp;Łodzi.
+        </h1>
+
+        <p class="hero-description">
+          Okrągłe urodziny, rocznica ślubu, jubileusz dziadków –
+          świętujcie w kameralnej sali na wyłączność, do 33 osób.
+          Przyjęcia wieczorne trwają do 24:00.
+        </p>
+
+        <a class="button" href={`tel:${phoneLink}`}>
+          <span>Sprawdź wolny termin</span>
+          <span class="arrow">→</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <div class="wrap">
+
+      <div class="eyebrow">JUBILEUSZE I ROCZNICE</div>
+
+      <h2>Wieczór dla najbliższych.</h2>
+
+      <p class="lead">
+        Sala tylko dla Waszych gości. Wieczorem nabiera klimatu, a ogródek
+        pozwala na chwilę rozmowy z dala od stołu.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>W cenie wynajmu</h3>
+
+          <ul class="checklist">
+            <li>8 godzin przyjęcia</li>
+            <li>2 dodatkowe godziny na przygotowanie i dekoracje</li>
+            <li>przygotowanie stołów i zastawy</li>
+            <li>sprzątanie po przyjęciu</li>
+            <li>sala na wyłączność</li>
+            <li>dostęp do ogródka i parking</li>
+          </ul>
+        </article>
+
+
+        <article class="card card-highlight">
+          <h3>Dlaczego na jubileusz?</h3>
+
+          <ul class="checklist">
+            <li>sobotni wieczór albo niedzielne popołudnie</li>
+            <li>przyjęcia wieczorne do 24:00</li>
+            <li>do 33 osób – lub do 45 przy przyjęciu z naszą obsługą</li>
+            <li>własny catering albo przyjęcie z obsługą</li>
+            <li>sprzątanie w cenie</li>
+          </ul>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <section>
+    <div class="wrap">
+
+      <div class="eyebrow">O CZYM PAMIĘTAĆ</div>
+
+      <h2>Jak przygotować jubileusz?</h2>
+
+      <div class="steps">
+
+        <article class="step">
+          <span class="step-number">1</span>
+          <h3>Termin</h3>
+          <p>Sobotni wieczór (1600 zł) albo niedziela (1400 zł). Przyjęcia wieczorne kończą się najpóźniej o 24:00.</p>
+        </article>
+
+        <article class="step">
+          <span class="step-number">2</span>
+          <h3>Goście</h3>
+          <p>Do 33 osób przy wynajmie sali, do 45 osób przy przyjęciu z naszą obsługą.</p>
+        </article>
+
+        <article class="step">
+          <span class="step-number">3</span>
+          <h3>Wspomnienia</h3>
+          <p>Zdjęcia z minionych lat i krótka przemowa to momenty, które goście pamiętają najdłużej.</p>
+        </article>
+
+        <article class="step">
+          <span class="step-number">4</span>
+          <h3>Dekoracje</h3>
+          <p>Masz 2 godziny przed przyjęciem, żeby przygotować salę na tę okazję.</p>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <section>
+    <div class="wrap">
+
+      <div class="eyebrow">SALA</div>
+
+      <h2>Zobacz salę.</h2>
+
+      <div class="photos">
+        <img src="/images/sala_swiatla.jpg" alt="Sala Nad Jasieniem z kolorowym oświetleniem" loading="lazy" />
+        <img src="/images/sala-wnetrze.jpg" alt="Część barowa sali Nad Jasieniem" loading="lazy" />
+        <img src="/images/sala-bar.jpg" alt="Długi stół nakryty obrusem w sali Nad Jasieniem" loading="lazy" />
+      </div>
+
+      <p class="lead">
+        <a class="text-link" href="/#galeria">Więcej zdjęć w galerii →</a>
+      </p>
+
+    </div>
+  </section>
+
+
+  <section class="dark">
+    <div class="wrap">
+
+      <div class="eyebrow">CENNIK WYNAJMU</div>
+
+      <h2>Sobota czy niedziela?</h2>
+
+      <div class="price-grid">
+
+        <article class="price-box">
+          <h3>Niedziela</h3>
+
+          <div class="price">
+            1400 zł
+          </div>
+
+          <p>Wynajem sali do 33 osób. Rodzinny obiad jubileuszowy.</p>
+        </article>
+
+
+        <article class="price-box">
+          <h3>Sobota</h3>
+
+          <div class="price">
+            1600 zł
+          </div>
+
+          <p>Wynajem sali do 33 osób. Wieczorne przyjęcie do 24:00.</p>
+        </article>
+
+      </div>
+
+
+      <div class="included">
+        <div>✓ 8 godzin przyjęcia</div>
+        <div>✓ 2h na przygotowanie</div>
+        <div>✓ stoły i zastawa</div>
+        <div>✓ sprzątanie</div>
+        <div>✓ sala na wyłączność</div>
+        <div>✓ dostęp do ogródka</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section>
+    <div class="wrap faq">
+
+      <div class="eyebrow">PYTANIA O JUBILEUSZ</div>
+
+      <h2>Najczęstsze pytania.</h2>
+
+      {faq.map((item) => (
+        <div class="faq-item">
+          <h3>{item.question}</h3>
+
+          <p>{item.answer}</p>
+        </div>
+      ))}
+
+    </div>
+  </section>
+
+
+  <section>
+    <div class="wrap">
+
+      <div class="eyebrow">INNE RODZINNE OKAZJE</div>
+
+      <h2>Świętuj z nami także…</h2>
+
+      <div class="occasions more">
+        <a class="occasion" href="/sala-na-chrzciny-lodz/">Chrzciny →</a>
+        <a class="occasion" href="/sala-na-roczek-lodz/">Roczek →</a>
+        <a class="occasion" href="/oferta/">Pełna oferta →</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="cta">
+    <div class="wrap cta-content">
+
+      <div class="eyebrow">REZERWACJA</div>
+
+      <h2>Zapytaj o termin jubileuszu.</h2>
+
+      <p>
+        Podaj datę i orientacyjną liczbę gości. Powiedz też, czy
+        wolisz własny catering, czy przyjęcie z naszą obsługą.
+      </p>
+
+      <a
+        class="phone"
+        href={`tel:${phoneLink}`}
+      >
+        {phoneDisplay}
+      </a>
+
+      <p>
+        Sala „Nad Jasieniem”<br />
+        Al. Politechniki 31<br />
+        93-557 Łódź
+      </p>
+
+      <a
+        class="button"
+        href={`tel:${phoneLink}`}
+      >
+        <span>Zadzwoń i zapytaj o termin</span>
+        <span class="arrow">→</span>
+      </a>
+
+    </div>
+  </section>
+
+</PrzyjecieLayout>

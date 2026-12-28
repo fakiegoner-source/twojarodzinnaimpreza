@@ -374,6 +374,18 @@ const faqSchema = {
       font-weight: 800;
     }
 
+    a.occasion {
+      text-decoration: none;
+      transition:
+        transform .25s ease,
+        border-color .25s ease;
+    }
+
+    a.occasion:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+    }
+
     .dark {
       background: var(--green);
       color: white;
@@ -718,9 +730,9 @@ const faqSchema = {
       <h2>Miejsce na wspólne chwile.</h2>
 
       <div class="occasions">
-        <div class="occasion">Chrzciny</div>
-        <div class="occasion">Roczki</div>
-        <div class="occasion">Jubileusze</div>
+        <a class="occasion" href="/sala-na-chrzciny-lodz/">Chrzciny →</a>
+        <a class="occasion" href="/sala-na-roczek-lodz/">Roczki →</a>
+        <a class="occasion" href="/sala-na-jubileusz-lodz/">Jubileusze →</a>
         <div class="occasion">Komunie</div>
         <div class="occasion">Spotkania rodzinne</div>
       </div>
