@@ -6,16 +6,12 @@ const phoneLink = '+48795309108';
 
 const faq = [
   {
-    question: 'Do której może trwać przyjęcie jubileuszowe?',
-    answer: 'Przyjęcia wieczorne kończą się najpóźniej o 24:00. Wynajem obejmuje 8 godzin przyjęcia i 2 dodatkowe godziny na przygotowanie sali.'
-  },
-  {
     question: 'Ile kosztuje sala na jubileusz?',
-    answer: 'Wynajem sali w niedzielę kosztuje 1400 zł, a w sobotę 1600 zł. W cenie jest 8 godzin przyjęcia, 2 godziny na przygotowanie, stoły i zastawa, sprzątanie oraz dostęp do ogródka.'
+    answer: 'Wynajem sali w piątek lub niedzielę kosztuje 1400 zł, a w sobotę 1600 zł. W cenie jest 8 godzin przyjęcia, 2 godziny na przygotowanie, stoły i zastawa, sprzątanie oraz dostęp do ogródka.'
   },
   {
     question: 'Ilu gości zmieści sala?',
-    answer: 'Przy samodzielnym wynajmie sala przeznaczona jest dla maksymalnie 33 osób. Przyjęcie z naszą obsługą i cateringiem możemy przygotować dla maksymalnie 45 osób.'
+    answer: 'Przy samodzielnym wynajmie sala przeznaczona jest dla maksymalnie 33 osób. Przyjęcie z naszą obsługą i cateringiem możemy przygotować dla maksymalnie 45 osób, w cenie od 150 zł za osobę.'
   },
   {
     question: 'Czy możemy mieć własny catering?',
@@ -43,7 +39,7 @@ const faqSchema = {
 
 <PrzyjecieLayout
   title="Sala na jubileusz i rocznicę ślubu w Łodzi | Nad Jasieniem"
-  description="Sala na jubileusz, okrągłe urodziny i rocznicę ślubu w Łodzi – na wyłączność, do 33 osób. Sobota 1600 zł, niedziela 1400 zł. Przyjęcia wieczorne do 24:00."
+  description="Sala na jubileusz, okrągłe urodziny i rocznicę ślubu w Łodzi – na wyłączność, do 33 osób. Sobota 1600 zł, piątek i niedziela 1400 zł."
   path="/sala-na-jubileusz-lodz/"
   image="/images/sala_swiatla.jpg"
   imageAlt="Sala Nad Jasieniem z kolorowym oświetleniem"
@@ -65,7 +61,6 @@ const faqSchema = {
         <p class="hero-description">
           Okrągłe urodziny, rocznica ślubu, jubileusz dziadków –
           świętujcie w kameralnej sali na wyłączność, do 33 osób.
-          Przyjęcia wieczorne trwają do 24:00.
         </p>
 
         <a class="button" href={`tel:${phoneLink}`}>
@@ -110,8 +105,8 @@ const faqSchema = {
           <h3>Dlaczego na jubileusz?</h3>
 
           <ul class="checklist">
-            <li>sobotni wieczór albo niedzielne popołudnie</li>
-            <li>przyjęcia wieczorne do 24:00</li>
+            <li>piątkowy lub sobotni wieczór</li>
+            <li>albo niedzielne popołudnie</li>
             <li>do 33 osób – lub do 45 przy przyjęciu z naszą obsługą</li>
             <li>własny catering albo przyjęcie z obsługą</li>
             <li>sprzątanie w cenie</li>
@@ -136,7 +131,7 @@ const faqSchema = {
         <article class="step">
           <span class="step-number">1</span>
           <h3>Termin</h3>
-          <p>Sobotni wieczór (1600 zł) albo niedziela (1400 zł). Przyjęcia wieczorne kończą się najpóźniej o 24:00.</p>
+          <p>Sobotni wieczór (1600 zł) albo piątek lub niedziela (1400 zł).</p>
         </article>
 
         <article class="step">
@@ -189,18 +184,18 @@ const faqSchema = {
 
       <div class="eyebrow">CENNIK WYNAJMU</div>
 
-      <h2>Sobota czy niedziela?</h2>
+      <h2>Którego dnia świętujecie?</h2>
 
       <div class="price-grid">
 
         <article class="price-box">
-          <h3>Niedziela</h3>
+          <h3>Piątek lub Niedziela</h3>
 
           <div class="price">
             1400 zł
           </div>
 
-          <p>Wynajem sali do 33 osób. Rodzinny obiad jubileuszowy.</p>
+          <p>Wynajem sali do 33 osób. Piątkowa kolacja lub niedzielny obiad jubileuszowy.</p>
         </article>
 
 
@@ -211,7 +206,7 @@ const faqSchema = {
             1600 zł
           </div>
 
-          <p>Wynajem sali do 33 osób. Wieczorne przyjęcie do 24:00.</p>
+          <p>Wynajem sali do 33 osób. Wieczorne przyjęcie dla najbliższych.</p>
         </article>
 
       </div>

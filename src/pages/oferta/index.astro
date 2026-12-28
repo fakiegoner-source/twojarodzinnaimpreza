@@ -5,7 +5,7 @@ const phoneLink = '+48795309108';
 const faq = [
   {
     question: 'Ile kosztuje wynajem sali w weekend?',
-    answer: 'Wynajem sali w niedzielę kosztuje 1400 zł, a w sobotę 1600 zł. W cenie jest 8 godzin przyjęcia, 2 godziny na przygotowanie, stoły i zastawa, sprzątanie oraz dostęp do ogródka.'
+    answer: 'Wynajem sali w piątek lub niedzielę kosztuje 1400 zł, a w sobotę 1600 zł. W cenie jest 8 godzin przyjęcia, 2 godziny na przygotowanie, stoły i zastawa, sprzątanie oraz dostęp do ogródka.'
   },
   {
     question: 'Ile osób mieści sala?',
@@ -14,10 +14,6 @@ const faq = [
   {
     question: 'Na ile godzin wynajmowana jest sala?',
     answer: 'Wynajem obejmuje 8 godzin przyjęcia oraz dodatkowe 2 godziny na przygotowanie i dekorację sali.'
-  },
-  {
-    question: 'Do której może trwać przyjęcie?',
-    answer: 'Przyjęcia wieczorne kończą się najpóźniej o 24:00.'
   },
   {
     question: 'Czy można mieć własny catering?',
@@ -33,7 +29,7 @@ const faq = [
   },
   {
     question: 'Na jakie okazje sprawdza się sala?',
-    answer: 'Na rodzinne uroczystości: przyjęcia po chrzcie, roczki, jubileusze i rocznice ślubu, komunie oraz rodzinne obiady.'
+    answer: 'Na rodzinne uroczystości: urodziny, przyjęcia po chrzcie, roczki, jubileusze, przyjęcia weselne i rocznice ślubu, komunie oraz rodzinne obiady.'
   }
 ];
 
@@ -61,7 +57,7 @@ const faqSchema = {
 
   <meta
     name="description"
-    content="Wynajem sali na przyjęcia rodzinne w Łodzi: niedziela 1400 zł, sobota 1600 zł. Sala na wyłączność do 33 osób, 8 h przyjęcia + 2 h na przygotowanie."
+    content="Wynajem sali na przyjęcia rodzinne w Łodzi: piątek lub niedziela 1400 zł, sobota 1600 zł. Sala na wyłączność do 33 osób, 8 h przyjęcia + 2 h na przygotowanie."
   />
 
   <link
@@ -75,7 +71,7 @@ const faqSchema = {
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:site_name" content="Sala Nad Jasieniem" />
   <meta property="og:title" content="Wynajem sali na przyjęcia rodzinne w Łodzi" />
-  <meta property="og:description" content="Niedziela 1400 zł, sobota 1600 zł. Sala na wyłączność do 33 osób, 8 godzin przyjęcia i 2 godziny na przygotowanie." />
+  <meta property="og:description" content="Piątek lub niedziela 1400 zł, sobota 1600 zł. Sala na wyłączność do 33 osób, 8 godzin przyjęcia i 2 godziny na przygotowanie." />
   <meta property="og:url" content="https://salanadjasieniem.pl/oferta/" />
   <meta property="og:image" content="https://salanadjasieniem.pl/images/sala-stoly.jpg" />
   <meta property="og:image:alt" content="Ustawienie stołów w sali Nad Jasieniem" />
@@ -327,6 +323,16 @@ const faqSchema = {
 
     .card-highlight {
       background: var(--green-soft);
+    }
+
+        .card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card .price {
+      margin-top: auto;
+      padding-top: 20px;
     }
 
     .price {
@@ -714,7 +720,7 @@ const faqSchema = {
             <li>bez dodatkowej opłaty za wynajem sali</li>
           </ul>
 
-          <div class="price">Wycena indywidualna</div>
+          <div class="price">od 150 zł / os.</div>
         </article>
 
       </div>
@@ -751,7 +757,7 @@ const faqSchema = {
       <div class="price-grid">
 
         <article class="price-box">
-          <h3>Niedziela</h3>
+          <h3>Piątek lub niedziela</h3>
 
           <div class="price">
             1400 zł
@@ -768,7 +774,7 @@ const faqSchema = {
             1600 zł
           </div>
 
-          <p>Wynajem sali do 33 osób. Na jubileusz, rocznicę ślubu lub wieczorne przyjęcie do 24:00.</p>
+          <p>Wynajem sali do 33 osób. Na jubileusz, rocznicę ślubu lub wieczorne przyjęcie.</p>
         </article>
 
       </div>
